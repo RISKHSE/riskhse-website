@@ -32,7 +32,7 @@
   "foundingDate": "2022",
   "founder": {"@type": "Person", "name": "Cameron O'Sullivan", "jobTitle": "Founder & Director", "sameAs": "https://www.linkedin.com/in/cameron-osullivan/"},
   "address": {"@type": "PostalAddress", "addressLocality": "Brisbane", "addressRegion": "QLD", "postalCode": "4000", "addressCountry": "AU"},
-  "areaServed": [{"@type": "State", "name": "Queensland"}, {"@type": "Country", "name": "Australia"}],
+  "areaServed": [{"@type": "State", "name": "Queensland"}, {"@type": "State", "name": "New South Wales"}, {"@type": "State", "name": "South Australia"}, {"@type": "State", "name": "Northern Territory"}, {"@type": "Country", "name": "Australia"}],
   "sameAs": ["https://www.linkedin.com/company/risk-hse-pty-ltd/", "https://www.linkedin.com/in/cameron-osullivan/"],
   "knowsAbout": ["Safety management systems", "Work health and safety", "Safety leadership", "Risk management", "Contractor management", "Incident investigation", "HSE assurance"],
   "hasOfferCatalog": {"@type": "OfferCatalog", "name": "HSE advisory services", "itemListElement": [
@@ -44,6 +44,78 @@
     {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Senior Leadership Health and Safety Coaching"}},
     {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Health and Safety Assurance Programs"}}
   ]}
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What does an HSE consultant do?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "An HSE consultant helps a business manage health, safety and environmental risk. That can mean building or reviewing your safety management system, running risk workshops, leading investigations, or coaching your leaders. At RISK.HSE, the focus is on making sure your system matches how work is actually done in the field."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is a safety management system, and does my business need one?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A safety management system (SMS) is the set of policies, procedures and checks you use to control your risks. Every business with WHS duties needs a way to manage risk. In some sectors a formal SMS is a legal requirement, such as operating plant under Queensland's petroleum and gas safety laws, and it's often a condition of tendering for major operators."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is a section 675 safety management system?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Under section 675 of Queensland's Petroleum and Gas (Production and Safety) Act 2004, the operator of an operating plant must have a safety management system in place before the plant runs. RISK.HSE helps operators and contractors write a s675 SMS, or review an existing one, so it meets the Act and works on site."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What are an officer's WHS due diligence duties?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Directors and senior officers must take reasonable steps to understand their operations and hazards, make sure resources and processes are in place to manage risk, and verify that those controls are working. RISK.HSE runs short sessions that give boards and owners the questions to ask, and shows them how to check the answers."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is a critical control, and how do I know which ones matter?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A critical control is one that, if it's missing or fails, leaves nothing else stopping a serious event. Examples are isolation, separation from mobile plant and gas testing. We use BowTie workshops with your team to find the few controls that would stop your worst day. Then we set up simple field checks for them."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can you help us pass contractor prequalification (Avetta, ISNetworld and similar)?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. We prepare the HSE documents, evidence and responses that major operators and miners ask for in prequalification. We make sure they match how your crews actually work, so they also hold up in an audit."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "We don't have an HSE manager. Where do we start?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Start with the two or three jobs most likely to seriously hurt someone. Decide what must be in place before each one starts and who checks it, then watch the work regularly. RISK.HSE can act as your part-time HSE lead or set up a fit-for-size system, without the 200-page manual."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which industries and areas does RISK.HSE work in?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "We work across energy (oil and gas, and renewables), mining and resources, construction, transport and logistics, and agriculture. We're based in Brisbane and work across Queensland, NSW, SA and the NT, with remote support nationally. All work is delivered personally by founder Cameron O'Sullivan, who has 15+ years of HSE leadership with Tier 1 operators."
+   }
+  }
+ ]
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -306,6 +378,41 @@ footer{background:#050E15;padding:48px 0 34px;color:#8496A2;font-size:14px}
   .clients .wrap{flex-direction:column;align-items:flex-start}
 }
 </style>
+<style>
+/* service pages and FAQ */
+.nav-links a{white-space:nowrap}
+@media(min-width:901px) and (max-width:1240px){.nav-links{gap:22px}.nav-phone{display:none}}
+@media(min-width:1241px){.nav-links{gap:28px}}
+.page-hero{background:linear-gradient(180deg,#0A1824 0%,#0F2232 60%,#1A3346 100%);padding:clamp(140px,18vh,190px) 0 clamp(56px,7vw,88px);border-bottom:1px solid rgba(232,184,75,.35)}
+.page-hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(48px,7vw,96px);line-height:.95;color:#fff;text-wrap:balance;max-width:960px}
+.page-hero .lead{max-width:720px}
+.crumbs{font-size:13px;letter-spacing:.06em;color:#8FA0AC;margin-bottom:22px}
+.crumbs a{color:#C4CED5;text-decoration:none}.crumbs a:hover{color:var(--amber)}
+.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,72px)}
+.ticks{list-style:none;display:grid;gap:14px;margin-top:8px}
+.ticks li{position:relative;padding-left:30px;font-size:16.5px;color:var(--ink)}
+.ticks li::before{content:"";position:absolute;left:0;top:9px;width:14px;height:8px;border-left:2.5px solid var(--amber-d);border-bottom:2.5px solid var(--amber-d);transform:rotate(-45deg)}
+.band:not(.light) .ticks li{color:#DCE3E8}
+h2.sub-title{font-family:var(--disp);font-weight:400;font-size:clamp(34px,4vw,48px);line-height:1;color:var(--navy);margin-bottom:18px}
+.band:not(.light) h2.sub-title{color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.chips span{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);border:1px solid rgba(232,184,75,.45);padding:8px 12px}
+.faq-list{display:grid;gap:12px;max-width:900px}
+.faq-list details{background:#fff;border:1px solid var(--line-d)}
+.faq-list summary{cursor:pointer;list-style:none;padding:20px 56px 20px 24px;font-size:18px;font-weight:600;color:var(--navy);position:relative}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";position:absolute;right:24px;top:50%;transform:translateY(-50%);font-family:var(--disp);font-size:30px;color:var(--amber-d)}
+.faq-list details[open] summary::after{content:"\2013"}
+.faq-list .ans{padding:0 24px 22px;color:var(--muted);font-size:16px}
+.svc .more{margin-top:auto;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--amber-d);text-decoration:none}
+.svc .more:hover{color:var(--navy)}
+.svc .more::after{content:"";position:absolute;inset:0}
+.other-svcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.other-svcs a{display:block;padding:18px 20px;border:1px solid var(--line);color:#DCE3E8;text-decoration:none;font-weight:600;transition:border-color .2s,color .2s}
+.other-svcs a:hover{border-color:var(--amber);color:var(--amber)}
+@media(max-width:900px){.two-col{grid-template-columns:minmax(0,1fr)}.other-svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.other-svcs{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 
 <body>
@@ -338,6 +445,7 @@ footer{background:#050E15;padding:48px 0 34px;color:#8496A2;font-size:14px}
       <li><a href="#sectors">Sectors</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="#why">Why us</a></li>
+      <li><a href="#faq">FAQ</a></li>
       <li><a href="#engage">Engage</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -455,13 +563,13 @@ footer{background:#050E15;padding:48px 0 34px;color:#8496A2;font-size:14px}
       <p class="lead">Seven focused services, each tailored to your operational context.</p>
     </div>
     <div class="svc-grid">
-      <article class="svc reveal"><div class="svc-top"><span class="svc-n">01</span><span class="svc-tag">Strategy</span></div><h3>Health and Safety Consulting</h3><p>Safety management systems built around your actual operations, not a generic template. Aligned to ISO 45001, WHS legislation and the Qld Petroleum &amp; Gas Act, and sized for your business.</p></article>
-      <article class="svc reveal"><div class="svc-top"><span class="svc-n">02</span><span class="svc-tag">Leadership</span></div><h3>Safety Culture &amp; Leadership</h3><p>Diagnose what your people actually believe about risk and what your informal systems reward, then build a culture where the system and the field say the same thing.</p></article>
-      <article class="svc reveal"><div class="svc-top"><span class="svc-n">03</span><span class="svc-tag">Compliance</span></div><h3>Risk Management</h3><p>BowTie and critical control workshops that show where your real barriers sit. Includes TapRoot and Human Factors incident investigation that is root-cause focused, not blame focused.</p></article>
-      <article class="svc reveal"><div class="svc-top"><span class="svc-n">04</span><span class="svc-tag">Delivery</span></div><h3>Project Health and Safety</h3><p>Campaign and project HSE from tender to close-out: contractor selection and prequalification, interfaces, pre-mobilisation verification and site readiness.</p></article>
-      <article class="svc reveal"><div class="svc-top"><span class="svc-n">05</span><span class="svc-tag">People</span></div><h3>Building Health and Safety Teams</h3><p>Structure, roles and consistent processes for HSE teams, built on experience leading an 18-person team across rigs, construction and production facilities.</p></article>
-      <article class="svc reveal"><div class="svc-top"><span class="svc-n">06</span><span class="svc-tag">Leadership</span></div><h3>Senior Leadership H&amp;S Coaching</h3><p>One-on-one coaching for owners, directors, executives and site leaders: visible leadership, safety conversations and officer due diligence duties.</p></article>
-      <article class="svc reveal"><div class="svc-top"><span class="svc-n">07</span><span class="svc-tag">Assurance</span></div><h3>Health and Safety Assurance Programs</h3><p>Senior-led field verification that your controls work under real conditions, plus independent assurance for boards, investors and acquirers.</p></article>
+      <article class="svc reveal"><div class="svc-top"><span class="svc-n">01</span><span class="svc-tag">Strategy</span></div><h3>Health and Safety Consulting</h3><p>Safety management systems built around your actual operations, not a generic template. Aligned to ISO 45001, WHS legislation and the Qld Petroleum &amp; Gas Act, and sized for your business.</p><a class="more" href="/services/safety-management-systems">How it works →</a></article>
+      <article class="svc reveal"><div class="svc-top"><span class="svc-n">02</span><span class="svc-tag">Leadership</span></div><h3>Safety Culture &amp; Leadership</h3><p>Diagnose what your people actually believe about risk and what your informal systems reward, then build a culture where the system and the field say the same thing.</p><a class="more" href="/services/safety-culture-leadership">How it works →</a></article>
+      <article class="svc reveal"><div class="svc-top"><span class="svc-n">03</span><span class="svc-tag">Compliance</span></div><h3>Risk Management</h3><p>BowTie and critical control workshops that show where your real barriers sit. Includes TapRoot and Human Factors incident investigation that is root-cause focused, not blame focused.</p><a class="more" href="/services/risk-management">How it works →</a></article>
+      <article class="svc reveal"><div class="svc-top"><span class="svc-n">04</span><span class="svc-tag">Delivery</span></div><h3>Project Health and Safety</h3><p>Campaign and project HSE from tender to close-out: contractor selection and prequalification, interfaces, pre-mobilisation verification and site readiness.</p><a class="more" href="/services/project-health-safety">How it works →</a></article>
+      <article class="svc reveal"><div class="svc-top"><span class="svc-n">05</span><span class="svc-tag">People</span></div><h3>Building Health and Safety Teams</h3><p>Structure, roles and consistent processes for HSE teams, built on experience leading an 18-person team across rigs, construction and production facilities.</p><a class="more" href="/services/building-hse-teams">How it works →</a></article>
+      <article class="svc reveal"><div class="svc-top"><span class="svc-n">06</span><span class="svc-tag">Leadership</span></div><h3>Senior Leadership H&amp;S Coaching</h3><p>One-on-one coaching for owners, directors, executives and site leaders: visible leadership, safety conversations and officer due diligence duties.</p><a class="more" href="/services/leadership-coaching">How it works →</a></article>
+      <article class="svc reveal"><div class="svc-top"><span class="svc-n">07</span><span class="svc-tag">Assurance</span></div><h3>Health and Safety Assurance Programs</h3><p>Senior-led field verification that your controls work under real conditions, plus independent assurance for boards, investors and acquirers.</p><a class="more" href="/services/hse-assurance">How it works →</a></article>
       <article class="svc cta reveal"><h3>Not sure where to start?</h3><p>A 30-minute conversation about your biggest HSE challenge. No proposal, no obligation.</p><a href="#contact" class="btn btn-amber">Talk to Cameron <span class="arr">→</span></a></article>
     </div>
   </div>
@@ -535,6 +643,23 @@ footer{background:#050E15;padding:48px 0 34px;color:#8496A2;font-size:14px}
   </div>
 </section>
 
+<section class="band light" id="faq">
+  <div class="wrap">
+    <div class="head-row">
+      <div><div class="eyebrow">FAQ</div><h2 class="title">Straight answers.</h2></div>
+      <p class="lead">Common questions about safety management systems, critical risk and working with RISK.HSE.</p>
+    </div>
+    <div class="faq-list"><details><summary>What does an HSE consultant do?</summary><div class="ans">An HSE consultant helps a business manage health, safety and environmental risk. That can mean building or reviewing your safety management system, running risk workshops, leading investigations, or coaching your leaders. At RISK.HSE, the focus is on making sure your system matches how work is actually done in the field.</div></details>
+<details><summary>What is a safety management system, and does my business need one?</summary><div class="ans">A safety management system (SMS) is the set of policies, procedures and checks you use to control your risks. Every business with WHS duties needs a way to manage risk. In some sectors a formal SMS is a legal requirement, such as operating plant under Queensland&#x27;s petroleum and gas safety laws, and it&#x27;s often a condition of tendering for major operators.</div></details>
+<details><summary>What is a section 675 safety management system?</summary><div class="ans">Under section 675 of Queensland&#x27;s Petroleum and Gas (Production and Safety) Act 2004, the operator of an operating plant must have a safety management system in place before the plant runs. RISK.HSE helps operators and contractors write a s675 SMS, or review an existing one, so it meets the Act and works on site.</div></details>
+<details><summary>What are an officer&#x27;s WHS due diligence duties?</summary><div class="ans">Directors and senior officers must take reasonable steps to understand their operations and hazards, make sure resources and processes are in place to manage risk, and verify that those controls are working. RISK.HSE runs short sessions that give boards and owners the questions to ask, and shows them how to check the answers.</div></details>
+<details><summary>What is a critical control, and how do I know which ones matter?</summary><div class="ans">A critical control is one that, if it&#x27;s missing or fails, leaves nothing else stopping a serious event. Examples are isolation, separation from mobile plant and gas testing. We use BowTie workshops with your team to find the few controls that would stop your worst day. Then we set up simple field checks for them.</div></details>
+<details><summary>Can you help us pass contractor prequalification (Avetta, ISNetworld and similar)?</summary><div class="ans">Yes. We prepare the HSE documents, evidence and responses that major operators and miners ask for in prequalification. We make sure they match how your crews actually work, so they also hold up in an audit.</div></details>
+<details><summary>We don&#x27;t have an HSE manager. Where do we start?</summary><div class="ans">Start with the two or three jobs most likely to seriously hurt someone. Decide what must be in place before each one starts and who checks it, then watch the work regularly. RISK.HSE can act as your part-time HSE lead or set up a fit-for-size system, without the 200-page manual.</div></details>
+<details><summary>Which industries and areas does RISK.HSE work in?</summary><div class="ans">We work across energy (oil and gas, and renewables), mining and resources, construction, transport and logistics, and agriculture. We&#x27;re based in Brisbane and work across Queensland, NSW, SA and the NT, with remote support nationally. All work is delivered personally by founder Cameron O&#x27;Sullivan, who has 15+ years of HSE leadership with Tier 1 operators.</div></details></div>
+  </div>
+</section>
+
 <section class="notes">
   <div class="wrap">
     <div>
@@ -583,8 +708,8 @@ footer{background:#050E15;padding:48px 0 34px;color:#8496A2;font-size:14px}
         <p>Independent HSE advisory for energy, resources, construction, transport and agriculture. Brisbane based, national reach.</p>
       </div>
       <ul class="f-links">
-        <li><a href="#about">About</a></li><li><a href="#sectors">Sectors</a></li><li><a href="#services">Services</a></li><li><a href="#engage">Engage</a></li><li><a href="#contact">Contact</a></li>
-        <li><a href="https://www.linkedin.com/company/risk-hse-pty-ltd/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="#about">About</a></li><li><a href="#sectors">Sectors</a></li><li><a href="#services">Services</a></li><li><a href="#engage">Engage</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li>
+        <li><a href="https://www.linkedin.com/company/risk-hse-pty-ltd/" target="_blank" rel="noopener">Follow us on LinkedIn</a></li>
       </ul>
     </div>
     <div class="f-bot">
